@@ -1,5 +1,5 @@
 # suricata
-Build suricata to OpenWrt x86/64
+Build suricata (https://suricata.io/) to OpenWrt x86/64
 (For my personal use..)
 
 #Releases:
